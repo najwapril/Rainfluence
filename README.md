@@ -11,4 +11,6 @@ A mobile app prototype designed to help users prepare for floods and access guid
 ## Design System
 ![Design System](design-system.jpg)
 ## User Flow
-![User Flow](user-flow.png)
+![User Flow](user-flow-1.png)
+![User Flow](user-flow-2.png)
+![User Flow](user-flow-3.png)
