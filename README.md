@@ -2,9 +2,9 @@
 rainfluence/
 ├── README.md
 ├── assets/
-│   ├── home-screen.png
-│   ├── preparation-checklist.png
-│   └── flood-guide.png
+│   ├── ![Home Screen](home-screen.jpg)
+│   ├── ![Preparation Checklist](preparation-checklist.jpg)
+│   └── ![Flood Action Guide](flood-guide.jpg)
 └── documentation/
-    ├── user-flow.png
-    └── design-system.png
+    ├── ![User Flow](user-flow.png)
+    └── ![Design System](design-system.jpg)
